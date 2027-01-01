@@ -1,0 +1,6 @@
+<resources>
+    <color name="window">#0F0F0F</color>
+    <style name="Theme.Smotrelka" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/window</item>
+    </style>
+</resources>
